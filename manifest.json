@@ -1,0 +1,22 @@
+{
+  "name": "Shri Karyalaya — श्री कार्यालयः",
+  "short_name": "श्री कार्यालय",
+  "description": "100% Offline-First All-in-One Office Suite, Universal File Reader, Media Player, Archive Manager & Document Utility PWA. A Shriradhakrishnasharnam Informatics Initiative.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFFBF5",
+  "theme_color": "#D84315",
+  "lang": "hi",
+  "dir": "ltr",
+  "categories": ["productivity", "utilities", "education"],
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

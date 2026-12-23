@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Shri">
+  <defs>
+    <linearGradient id="shriBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF8F00"/>
+      <stop offset="52%" stop-color="#D84315"/>
+      <stop offset="100%" stop-color="#880E4F"/>
+    </linearGradient>
+    <linearGradient id="shriGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE082"/>
+      <stop offset="50%" stop-color="#FFD54F"/>
+      <stop offset="100%" stop-color="#FFB300"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" ry="28" fill="url(#shriBg)" stroke="url(#shriGold)" stroke-width="5"/>
+  <rect x="13" y="13" width="102" height="102" rx="21" ry="21" fill="none" stroke="#FFD54F" stroke-opacity="0.38" stroke-width="1.5"/>
+  <text x="64" y="84" text-anchor="middle" font-family="'Noto Serif Devanagari', 'Noto Sans Devanagari', 'Nirmala UI', 'Kohinoor Devanagari', serif" font-size="66" font-weight="700" fill="#FFF8E1" stroke="#4A081C" stroke-width="1" paint-order="stroke fill">श्री</text>
+</svg>

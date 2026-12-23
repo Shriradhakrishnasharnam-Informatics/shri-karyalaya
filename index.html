@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<!--
+  Shriradhakrishnasharnam Informatics — Shri Software Ecosystem
+  Copyright (C) 2026 B. R. Shriradhakrishnasharnam / Shriradhakrishnasharnam Informatics
+
+  SPDX-License-Identifier: AGPL-3.0-or-later
+  See LICENSE for full AGPLv3 terms and NOTICE for trademark & commercial licensing.
+-->
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shri Karyalaya — श्री कार्यालयः</title>
+  <meta name="description" content="100% offline-first all-in-one office suite, universal file reader, media player, archive manager, and Devanagari document utility PWA. GNU AGPLv3." />
+  <meta name="theme-color" content="#D84315" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="apple-touch-icon" href="./favicon.svg" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Bar -->
+    <header class="topbar" role="banner">
+      <div class="topbar-left">
+        <button type="button" id="mobile-menu-btn" class="btn-icon mobile-menu-btn" data-i18n-title="menu" aria-label="Menu">☰</button>
+        <div class="brand" id="brand-home" role="button" tabindex="0">
+          <img src="./favicon.svg" alt="श्री" />
+          <div class="brand-text">
+            <span class="brand-title" data-i18n="appName">Shri Karyalaya</span>
+            <span class="brand-date" id="topbar-date"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-center">
+        <input type="search" id="global-search-input" class="global-search" data-i18n-placeholder="searchPlaceholder" placeholder="Search local files..." />
+      </div>
+
+      <div class="topbar-right">
+        <div class="lang-switcher" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang-btn="hi">हिन्दी</button>
+          <button type="button" class="lang-btn active" data-lang-btn="en">English</button>
+          <button type="button" class="lang-btn" data-lang-btn="sa">संस्कृतम्</button>
+        </div>
+        <button type="button" id="theme-toggle-btn" class="btn-icon" data-i18n-title="darkMode" title="Dark Mode">◐</button>
+      </div>
+    </header>
+
+    <div class="app-body">
+      <!-- Navigation Sidebar -->
+      <nav class="sidebar" id="sidebar" aria-label="Workstation Modules">
+        <button type="button" class="nav-item active" data-module="hub"><span class="nav-icon">⌂</span><span data-i18n="nav.hub">Hub</span></button>
+        <button type="button" class="nav-item" data-module="doc"><span class="nav-icon">▤</span><span data-i18n="nav.doc">Documents</span></button>
+        <button type="button" class="nav-item" data-module="sheet"><span class="nav-icon">▦</span><span data-i18n="nav.sheet">Spreadsheets</span></button>
+        <button type="button" class="nav-item" data-module="slide"><span class="nav-icon">◫</span><span data-i18n="nav.slide">Presentations</span></button>
+        <button type="button" class="nav-item" data-module="notes"><span class="nav-icon">✎</span><span data-i18n="nav.notes">Notes &amp; JSON</span></button>
+        <div class="sidebar-divider"></div>
+        <button type="button" class="nav-item" data-module="reader"><span class="nav-icon">◰</span><span data-i18n="nav.reader">Reader</span></button>
+        <button type="button" class="nav-item" data-module="media"><span class="nav-icon">▶</span><span data-i18n="nav.media">Media Player</span></button>
+        <button type="button" class="nav-item" data-module="archive"><span class="nav-icon">⬒</span><span data-i18n="nav.archive">ZIP &amp; Convert</span></button>
+        <button type="button" class="nav-item" data-module="lipi"><span class="nav-icon">अ</span><span data-i18n="nav.lipi">Lipi-Setu &amp; PDF</span></button>
+        <button type="button" class="nav-item" data-module="utils"><span class="nav-icon">⊞</span><span data-i18n="nav.utils">Utilities</span></button>
+        <div class="sidebar-divider"></div>
+        <button type="button" id="sidebar-open-file-btn" class="btn btn-primary btn-sm sidebar-open-btn" data-i18n="openAnyFile">Open Any Local File</button>
+      </nav>
+
+      <!-- Hidden Universal File Input -->
+      <input type="file" id="universal-file-input" style="display:none" multiple />
+
+      <!-- Main Workspace Column -->
+      <div class="main-column">
+        <main class="workspace" id="workspace">
+          <section id="view-hub" class="module-view active"></section>
+          <section id="view-doc" class="module-view"></section>
+          <section id="view-sheet" class="module-view"></section>
+          <section id="view-slide" class="module-view"></section>
+          <section id="view-notes" class="module-view"></section>
+          <section id="view-reader" class="module-view"></section>
+          <section id="view-media" class="module-view"></section>
+          <section id="view-archive" class="module-view"></section>
+          <section id="view-lipi" class="module-view"></section>
+          <section id="view-utils" class="module-view"></section>
+        </main>
+
+        <!-- Localized Attribution Footer -->
+        <footer class="app-footer" role="contentinfo">
+          <div><strong data-i18n="footerOrg">A Shriradhakrishnasharnam Informatics Initiative</strong></div>
+          <div class="footer-links">
+            <span data-i18n="footerOffline">100% Offline · Zero Telemetry · Local Storage</span>
+            <span>·</span>
+            <a href="https://github.com/Shriradhakrishnasharnam-Informatics/shri-karyalaya" target="_blank" rel="noopener noreferrer" data-i18n="footerSource">Source Code (GNU AGPLv3)</a>
+            <span>·</span>
+            <a href="./NOTICE.md" target="_blank" rel="noopener noreferrer">NOTICE.md</a>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notifications -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Core Engines -->
+  <script src="./js/core/ui.js"></script>
+  <script src="./js/core/i18n.js"></script>
+  <script src="./js/core/db.js"></script>
+  <script src="./js/core/zip.js"></script>
+  <script src="./js/core/pdf.js"></script>
+  <script src="./js/core/qr.js"></script>
+  <script src="./js/core/ooxml.js"></script>
+
+  <!-- 10 Workstation Modules -->
+  <script src="./js/modules/hub.js"></script>
+  <script src="./js/modules/doc-studio.js"></script>
+  <script src="./js/modules/sheet.js"></script>
+  <script src="./js/modules/slides.js"></script>
+  <script src="./js/modules/notes.js"></script>
+  <script src="./js/modules/reader.js"></script>
+  <script src="./js/modules/media.js"></script>
+  <script src="./js/modules/archive.js"></script>
+  <script src="./js/modules/lipi-pdf.js"></script>
+  <script src="./js/modules/utilities.js"></script>
+
+  <!-- App Bootstrap -->
+  <script src="./js/app.js"></script>
+</body>
+</html>
