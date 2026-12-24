@@ -26,7 +26,7 @@
 
 ## Executive Overview
 
-**Shri Karyalaya** (**श्री कार्यालय | श्री कार्यालयः**) is an open-source, ad-free, 100% offline-first Progressive Web App (PWA) engineered as an all-in-one office suite, universal file reader, media player, archive manager, and document utility workstation for smartphones, 12-inch tablets, and desktop systems.
+**Shri Karyalaya** (**श्री कार्यालय | श्री कार्यालयः**) is an open-source, ad-free, 100% offline-first Progressive Web App (PWA) engineered as an all-in-one office suite, universal file reader, media player, archive manager, and document utility workstation for Smartphone, Tablet, Chromebook, Googlebook, Laptop, Desktop & Cloud.
 
 Built for academic, administrative, and everyday productivity across India, every single operation — parsing, editing, calculating, converting, playing media, and encrypting files — runs directly in your browser with zero cloud uploads, zero telemetry, zero ads, and zero login walls.
 
@@ -78,7 +78,7 @@ Every visible label, menu item, toolbar tooltip, tab, dialog, status message, em
 
 * **Devanagari Precision:** Configured with `Noto Serif Devanagari` and `Noto Sans Devanagari` with generous line-height so Hindi and Classical Sanskrit matras and conjuncts never clip.
 * **Adaptive Display Modes:** Supports **Light Mode**, **Dark Mode**, and strict high-contrast styling legible in **Grayscale** mode.
-* **Responsive Design:** Ergonomic layouts across compact smartphones, 12-inch tablets, and desktop workstations.
+* **Responsive Design:** Ergonomic layouts across Smartphone, Tablet, Chromebook, Googlebook, Laptop, Desktop & Cloud.
 
 ---
 
